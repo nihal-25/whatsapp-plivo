@@ -1,0 +1,12 @@
+do ngrok http 3000
+go to team console and check that one xml applicastion has answer url of myngrokurl/receive_call
+if not uodate it with api narayan sent
+then go to whatsapp in console  and edit number configuration to this xml application
+save that plivo whatsapp number in ur phone contact
+do node server.js
+whatsapp call the whatsapp number
+
+for outbound:
+curl -X POST http://localhost:3000/make_outbound_call \
+  -H "Content-Type: application/json" \
+  -d '{"recipientNumber": "919902443540"}'
